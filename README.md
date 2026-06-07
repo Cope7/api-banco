@@ -66,27 +66,6 @@ El manejo de errores está centralizado con un `@RestControllerAdvice`, con exce
 Con la aplicación en marcha, la documentación interactiva está disponible en:
 `http://localhost:8080/swagger-ui.html`
 
-## ▶️ Cómo ejecutarlo
-
-**Requisitos:** Java 17+, Maven y MySQL.
-
-1. Clona el repositorio:
-   ```bash
-   git clone https://github.com/Cope7/api-banco.git
-   cd api-banco/banco
-   ```
-2. Crea una base de datos en MySQL (por ejemplo, `banco`).
-3. Configura tus credenciales en `src/main/resources/application.properties`:
-   ```properties
-   spring.datasource.url=jdbc:mysql://localhost:3306/banco
-   spring.datasource.username=tu_usuario
-   spring.datasource.password=tu_contraseña
-   spring.jpa.hibernate.ddl-auto=update
-   ```
-4. Arranca la aplicación:
-   ```bash
-   ./mvnw spring-boot:run
-   ```
 
 ## 👤 Autor
 
